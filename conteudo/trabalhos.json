@@ -1045,32 +1045,6 @@
     ]
   },
   {
-    "id": "podsincar",
-    "titulo": "PodSincar",
-    "resumo": "Identidade visual para um podcast",
-    "categorias": [
-      "design"
-    ],
-    "selo": "Identidade Visual",
-    "ano": "2024",
-    "tamanho": "medio",
-    "capa": "assets/img/trabalhos/podsincar-logo.webp",
-    "papel": "Identidade visual",
-    "descricao": [
-      "Identidade visual do PodSincar, com logotipo, variações, paleta e aplicações para redes sociais e banner impresso."
-    ],
-    "galeria": [
-      {
-        "src": "assets/img/trabalhos/podsincar-logo.webp",
-        "legenda": "Logotipo"
-      },
-      {
-        "src": "assets/img/trabalhos/podsincar-id.webp",
-        "legenda": "Manual de identidade"
-      }
-    ]
-  },
-  {
     "id": "ilustracoes",
     "titulo": "Estudos sobre Ilustração",
     "resumo": "Pintura digital, personagens e quadrinhos",
