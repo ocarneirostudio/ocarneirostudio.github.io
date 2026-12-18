@@ -4,7 +4,7 @@ Para pensar nisso, vale voltar quase um século.
 
 ## Conhecemos a imagem, não a obra
 
-Pouca gente consegue explicar o que tornou a *Mona Lisa* tão importante para a história da arte. O sfumato, a perspectiva atmosférica, a construção do sorriso: tudo isso costuma ficar em segundo plano. E, ainda assim, qualquer pessoa reconhece a imagem em menos de um segundo. Ela está em livros, canecas, ímãs, memes.
+Pouca gente consegue explicar o que tornou a *Mona Lisa* tão importante para a história da arte. O esfumato, a perspectiva atmosférica, a construção do sorriso: tudo isso costuma ficar em segundo plano. E, ainda assim, qualquer pessoa reconhece a imagem em menos de um segundo. Ela está em livros, canecas, ímãs, memes.
 
 Até as "verdades" populares sobre o quadro dizem mais sobre a imagem do que sobre a obra. Todo mundo já ouviu que os olhos da Mona Lisa seguem quem olha para ela. Em 2019, pesquisadores da Universidade de Bielefeld testaram essa ideia e concluíram que, na verdade, o olhar dela aponta levemente para o lado (HORSTMANN; LOTH, 2019). O famoso "efeito Mona Lisa" não funciona direito na própria Mona Lisa.
 
