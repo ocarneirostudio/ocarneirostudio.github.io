@@ -51,6 +51,12 @@ Ou seja: o feito à mão virou argumento de venda. Aquilo que antes era só o mo
 
 Mas talvez a pergunta mais importante não seja sobre a imagem pronta, e sim sobre o que acontece com a gente durante o processo.
 
+## O que se perde no processo
+
+Na arte, o processo nunca foi só o caminho até o resultado. É no rascunho, no erro, na repetição e em cada pequena decisão que o artista desenvolve a técnica e, com ela, uma linguagem própria. O traço do Pomeroy e o rig do Stitch não nasceram prontos: são décadas de prática acumulada em cada movimento.
+
+Quando as decisões criativas passam para o algoritmo, o artista recebe a imagem, mas pula o percurso que o formaria. Perde-se a técnica que existe por trás dos processos. E sem técnica, sobra pouco espaço para a intenção: fica mais fácil aceitar o que aparece na tela do que construir aquilo que se imaginou.
+
 ## O tigrinho da criação
 
 Existe algo curioso em gerar imagens por inteligência artificial. Um comando, alguns segundos, e um resultado que ninguém consegue prever. Às vezes decepciona. Às vezes surpreende. E a gente clica de novo.
