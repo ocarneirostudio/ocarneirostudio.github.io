@@ -6,6 +6,8 @@ Para pensar nisso, vale voltar quase um século.
 
 Pouca gente consegue explicar o que tornou a *Mona Lisa* tão importante para a história da arte. O esfumato, a perspectiva atmosférica, a construção do sorriso: tudo isso costuma ficar em segundo plano. E, ainda assim, qualquer pessoa reconhece a imagem em menos de um segundo. Ela está em livros, canecas, ímãs, memes.
 
+Parte dessa fama nasceu de um crime. Em agosto de 1911, a *Mona Lisa* foi roubada do Louvre por Vincenzo Peruggia, um ex-funcionário do museu. Por mais de dois anos, jornais do mundo inteiro estamparam o rosto dela nas notícias do roubo, a polícia espalhou milhares de cópias pelas ruas de Paris e o público fazia fila para ver o espaço vazio na parede. Quando o quadro foi encontrado, em Florença, no fim de 1913, a obra já tinha virado imagem de massa: muita gente conhecia a reprodução antes de ver o original (HOOBLER; HOOBLER, 2009).
+
 Até as "verdades" populares sobre o quadro dizem mais sobre a imagem do que sobre a obra. Todo mundo já ouviu que os olhos da Mona Lisa seguem quem olha para ela. Em 2019, pesquisadores da Universidade de Bielefeld testaram essa ideia e concluíram que, na verdade, o olhar dela aponta levemente para o lado (HORSTMANN; LOTH, 2019). O famoso "efeito Mona Lisa" não funciona direito na própria Mona Lisa.
 
 <figure class="video-artigo"><div class="quadro-video"><button class="capa-yt" data-yt="BiaNYalkxoU" aria-label="Assistir vídeo sobre o efeito Mona Lisa"><img src="https://i.ytimg.com/vi/BiaNYalkxoU/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>Vídeo: VidTM Archives / YouTube</figcaption></figure>
@@ -88,6 +90,8 @@ BENJAMIN, Walter. *A obra de arte na era de sua reprodutibilidade técnica*. Tra
 FAST COMPANY. As AI slop floods feeds, luxury brands are going all in on handmade ads. *Fast Company*, 2026. Disponível em: https://www.fastcompany.com/91632291/prada-ad-luxury-brands-all-in-on-handmade-ads.
 
 FASHIONUNITED. Dior animated film suspected of using AI: luxury urged to prove its craftsmanship. *FashionUnited*, 2026. Disponível em: https://fashionunited.com/news/culture/dior-animated-film-suspected-of-using-ai-luxury-urged-to-prove-its-craftsmanship/2026110975639.
+
+HOOBLER, Dorothy; HOOBLER, Thomas. Stolen: the theft that made the Mona Lisa a masterpiece. *Smithsonian Magazine*, 2009. Disponível em: https://www.smithsonianmag.com/history/the-theft-that-made-the-mona-lisa-a-masterpiece-16406234/.
 
 HORSTMANN, Gernot; LOTH, Sebastian. The Mona Lisa illusion — scientists see her looking at them though she isn't. *i-Perception*, v. 10, n. 1, 2019.
 
