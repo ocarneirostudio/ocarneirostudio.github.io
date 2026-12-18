@@ -41,6 +41,10 @@ E não é só a Disney. Na campanha de fim de ano de 2026, *Drawing Prada: Anima
 
 <div class="videos-duas"><figure><div class="quadro-video"><button class="capa-yt" data-yt="jTiRRC-I1So" aria-label="Assistir o filme da campanha Drawing Prada"><img src="https://i.ytimg.com/vi/jTiRRC-I1So/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>Filme da campanha: Drawing Prada: Animated by Hand (Prada / YouTube)</figcaption></figure><figure><div class="quadro-video"><button class="capa-yt" data-yt="X3IGnVd0hss" aria-label="Assistir o making of da campanha Drawing Prada"><img src="https://i.ytimg.com/vi/X3IGnVd0hss/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>Making of da campanha (Prada / YouTube)</figcaption></figure></div>
 
+Mas nem todo "feito à mão" convence. O curta de fim de ano da Dior, dirigido por Sylvain Chomet, também foi apresentado como desenhado à mão, e logo apareceram suspeitas de que parte da animação tinha sido feita com IA. A marca e o diretor negam o uso de IA generativa (FASHIONUNITED, 2026). O ilustrador Sam Yang, do canal SamDoesArts, analisou o filme frame a frame e resumiu o incômodo de muitos artistas: se a marca usa a ferramenta, deveria dizer que usou.
+
+<figure class="video-artigo"><div class="quadro-video"><button class="capa-yt" data-yt="qOBB6z5fOso" aria-label="Assistir a análise do SamDoesArts sobre a propaganda da Dior"><img src="https://i.ytimg.com/vi/qOBB6z5fOso/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>Vídeo: SamDoesArts / YouTube (em inglês)</figcaption></figure>
+
 Ou seja: o feito à mão virou argumento de venda. Aquilo que antes era só o modo normal de fazer animação agora é tratado como luxo.
 
 Mas talvez a pergunta mais importante não seja sobre a imagem pronta, e sim sobre o que acontece com a gente durante o processo.
@@ -82,6 +86,8 @@ o que sobra para o artista?
 BENJAMIN, Walter. *A obra de arte na era de sua reprodutibilidade técnica*. Tradução de Gabriel Valladão Silva. Porto Alegre: L&PM, 2013.
 
 FAST COMPANY. As AI slop floods feeds, luxury brands are going all in on handmade ads. *Fast Company*, 2026. Disponível em: https://www.fastcompany.com/91632291/prada-ad-luxury-brands-all-in-on-handmade-ads.
+
+FASHIONUNITED. Dior animated film suspected of using AI: luxury urged to prove its craftsmanship. *FashionUnited*, 2026. Disponível em: https://fashionunited.com/news/culture/dior-animated-film-suspected-of-using-ai-luxury-urged-to-prove-its-craftsmanship/2026110975639.
 
 HORSTMANN, Gernot; LOTH, Sebastian. The Mona Lisa illusion — scientists see her looking at them though she isn't. *i-Perception*, v. 10, n. 1, 2019.
 
