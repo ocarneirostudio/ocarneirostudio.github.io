@@ -574,10 +574,15 @@ async function paginaArtigo() {
       <time datetime="${esc(a.data)}">${formatarData(a.data)}</time>
       ${(a.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}
     </div>
-    ${a.capa ? `<div class="capa"><img src="${esc(a.capa)}" alt=""></div>` : ""}
+    ${a.capa && a.capa_no_artigo !== false ? `<div class="capa"><img src="${esc(a.capa)}" alt=""></div>` : ""}
     <div class="texto">${html}</div>`;
   if (window.montarViz) window.montarViz(alvo);
   alvo.addEventListener("click", (e) => {
+    const ig = e.target.closest(".capa-ig");
+    if (ig && /^[\w-]+$/.test(ig.dataset.ig)) {
+      ig.outerHTML = `<iframe class="post-ig" src="https://www.instagram.com/reel/${ig.dataset.ig}/embed/captioned/" title="Post do Instagram" loading="lazy" allowfullscreen></iframe>`;
+      return;
+    }
     const b = e.target.closest(".capa-yt");
     if (!b) return;
     b.outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1" title="Vídeo do YouTube" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;

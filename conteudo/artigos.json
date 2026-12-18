@@ -1,5 +1,19 @@
 [
   {
+    "slug": "obra-de-arte-geracao-tecnica",
+    "titulo": "A obra de arte na era de sua geração técnica",
+    "data": "2026-12-17",
+    "resumo": "Se o algoritmo decide, o que sobra para o artista? Um ensaio a partir de Walter Benjamin sobre IA, animação feita à mão e o prazer de criar.",
+    "capa": "assets/img/artigos/benjamin-capa.webp",
+    "capa_no_artigo": false,
+    "tags": [
+      "Ensaio",
+      "Arte",
+      "IA",
+      "Animação"
+    ]
+  },
+  {
     "slug": "tcc-mascara-vocal",
     "titulo": "A máscara vocal: estudos sobre atuação na estruturação do movimento animado",
     "data": "2026-06-30",

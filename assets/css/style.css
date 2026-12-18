@@ -713,3 +713,21 @@ body[data-pagina="artigos"] .viz-card {
   --texto: #f1f2eb; --texto-2: var(--lilas); --texto-3: #85848d; --acento: var(--laranja); --tinta-acento: #000;
   color: var(--texto); font-family: var(--fonte);
 }
+
+/* ---------- Artigos: foto, vídeo e posts do Instagram dentro do texto ---------- */
+.texto figure { margin: 2.2rem 0; }
+.texto figcaption, .texto .credito { font-family: var(--fonte); font-size: .85rem; color: var(--texto-3); margin-top: .6rem; }
+.texto .credito { margin-top: -.6rem; }
+.texto .foto-artigo img { margin: 0; max-height: 720px; width: auto; max-width: 100%; }
+.texto .video-artigo .quadro-video { position: relative; }
+.texto .video-artigo iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.texto .posts-ig { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 2.2rem 0 1.2rem; }
+.texto .posts-ig figure { margin: 0; }
+.texto .capa-ig { width: 100%; aspect-ratio: 4 / 3; display: flex; flex-direction: column; justify-content: space-between; text-align: left; gap: .6rem;
+  padding: 18px; border-radius: var(--raio); background: var(--violeta); color: #f1f2eb; font-family: var(--fonte); cursor: pointer; transition: background .25s; }
+.texto .capa-ig:hover { background: #1f1d27; }
+.texto .capa-ig .ig-rotulo { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--lilas); }
+.texto .capa-ig .ig-titulo { font-size: 1.25rem; font-weight: 500; letter-spacing: -.02em; line-height: 1.15; }
+.texto .capa-ig .ig-acao { align-self: flex-start; font-size: .8rem; font-weight: 500; padding: .45rem .7rem; border-radius: var(--raio); background: var(--laranja); color: #000; }
+.texto .post-ig { width: 100%; aspect-ratio: 9 / 14; min-height: 520px; border: 0; border-radius: var(--raio); background: #fff; }
+@media (max-width: 560px) { .texto .posts-ig { grid-template-columns: 1fr; } .texto .capa-ig { aspect-ratio: auto; min-height: 200px; } }
