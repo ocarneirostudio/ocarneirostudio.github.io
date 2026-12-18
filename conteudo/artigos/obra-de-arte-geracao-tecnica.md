@@ -30,14 +30,16 @@ O curioso é o que veio depois. Em 2026, a Disney lançou o curta *Lilo & Scratc
 
 E isso deu trabalho, muito trabalho humano. No teste abaixo, o rigger Hector Abraham Torres mostra o Stitch saindo do desenho 2D original para um modelo 3D, que depois é animado para voltar a parecer desenhado à mão.
 
-<div class="posts-ig"><figure><button class="capa-ig" data-ig="DgVrQ4ayQXB" aria-label="Carregar post 1 do Instagram de @hat_rigs"><span class="ig-rotulo">Instagram · @hat_rigs</span><span class="ig-titulo">Teste de rig do Stitch, parte 1</span><span class="ig-acao">▶ Carregar post</span></button></figure><figure><button class="capa-ig" data-ig="Dgni8zQiWod" aria-label="Carregar post 2 do Instagram de @hat_rigs"><span class="ig-rotulo">Instagram · @hat_rigs</span><span class="ig-titulo">Teste de rig do Stitch, parte 2</span><span class="ig-acao">▶ Carregar post</span></button></figure></div>
-<p class="credito"><small>Rig: Hector Abraham Torres (@hat_rigs), Walt Disney Animation Studios. Os posts carregam do Instagram quando você clica.</small></p>
+<div class="posts-ig"><figure><button class="capa-ig" data-ig="DgVrQ4ayQXB" aria-label="Carregar post 1 do Instagram de @hat_rigs"><span class="ig-rotulo">Instagram · @hat_rigs</span><span class="ig-titulo">Teste de rig do Stitch, parte 1</span><span class="ig-acao">▶ Carregar post</span></button><figcaption><a href="https://www.instagram.com/reel/DgVrQ4ayQXB/" target="_blank" rel="noopener">Abrir no Instagram ↗</a></figcaption></figure><figure><button class="capa-ig" data-ig="Dgni8zQiWod" aria-label="Carregar post 2 do Instagram de @hat_rigs"><span class="ig-rotulo">Instagram · @hat_rigs</span><span class="ig-titulo">Teste de rig do Stitch, parte 2</span><span class="ig-acao">▶ Carregar post</span></button><figcaption><a href="https://www.instagram.com/reel/Dgni8zQiWod/" target="_blank" rel="noopener">Abrir no Instagram ↗</a></figcaption></figure></div>
+<p class="credito"><small>Rig: Hector Abraham Torres (@hat_rigs), Walt Disney Animation Studios. Os posts carregam do Instagram quando você clica. Se não aparecerem, use o link embaixo de cada um.</small></p>
 
 A estética voltou. Mas muitos dos artistas que faziam ela, não. E isso mostra que evolução tecnológica não é, necessariamente, evolução estética.
 
 ## O feito à mão como argumento de venda
 
 E não é só a Disney. Na campanha de fim de ano de 2026, *Drawing Prada: Animated by Hand*, a Prada colocou atores reais dentro de cenários ilustrados à mão por uma equipe liderada por John Pomeroy, animador com passagem por filmes como *Pocahontas* (PRADA, 2026). O filme da campanha pode ser visto [na página oficial da Prada](https://www.prada.com/ww/en/pradasphere/campaigns/2026/holiday.html). A revista *Fast Company* leu a campanha como parte de uma tendência: diante da enxurrada de conteúdo gerado por IA, marcas de luxo passaram a destacar o trabalho manual nos próprios anúncios (FAST COMPANY, 2026).
+
+<div class="videos-duas"><figure><div class="quadro-video"><button class="capa-yt" data-yt="jTiRRC-I1So" aria-label="Assistir o filme da campanha Drawing Prada"><img src="https://i.ytimg.com/vi/jTiRRC-I1So/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>Filme da campanha: Drawing Prada: Animated by Hand (Prada / YouTube)</figcaption></figure><figure><div class="quadro-video"><button class="capa-yt" data-yt="X3IGnVd0hss" aria-label="Assistir o making of da campanha Drawing Prada"><img src="https://i.ytimg.com/vi/X3IGnVd0hss/hqdefault.jpg" alt="" loading="lazy"></button></div><figcaption>Making of da campanha (Prada / YouTube)</figcaption></figure></div>
 
 Ou seja: o feito à mão virou argumento de venda. Aquilo que antes era só o modo normal de fazer animação agora é tratado como luxo.
 

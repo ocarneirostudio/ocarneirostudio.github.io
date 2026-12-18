@@ -731,3 +731,11 @@ body[data-pagina="artigos"] .viz-card {
 .texto .capa-ig .ig-acao { align-self: flex-start; font-size: .8rem; font-weight: 500; padding: .45rem .7rem; border-radius: var(--raio); background: var(--laranja); color: #000; }
 .texto .post-ig { width: 100%; aspect-ratio: 9 / 14; min-height: 520px; border: 0; border-radius: var(--raio); background: #fff; }
 @media (max-width: 560px) { .texto .posts-ig { grid-template-columns: 1fr; } .texto .capa-ig { aspect-ratio: auto; min-height: 200px; } }
+.texto .post-ig { aspect-ratio: auto; height: 680px; min-height: 0; }
+.texto .posts-ig figcaption a { color: var(--texto); text-decoration: underline; text-decoration-color: var(--laranja); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+@media (max-width: 560px) { .texto .post-ig { height: 620px; } }
+.texto .videos-duas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 2.2rem 0; }
+.texto .videos-duas figure { margin: 0; }
+.texto .videos-duas .quadro-video { position: relative; }
+.texto .videos-duas iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (max-width: 560px) { .texto .videos-duas { grid-template-columns: 1fr; } }
